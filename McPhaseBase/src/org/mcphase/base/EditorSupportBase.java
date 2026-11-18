@@ -14,7 +14,7 @@ import org.openide.loaders.DataObject;
 import org.openide.loaders.MultiDataObject;
 import org.openide.text.CloneableEditorSupport;
 import org.openide.text.DataEditorSupport;
-
+import org.openide.awt.UndoRedo;
 /**
  * This class implements a basic editor support to be used with multiple editors.
  * @author Till Hoffmann
@@ -24,6 +24,9 @@ public class EditorSupportBase extends DataEditorSupport implements OpenCookie, 
      * This class extends the basic DataEditorSupport.Env environment by a save
      * option.
      */
+    public UndoRedo getEditorUndoRedo() {
+    return getUndoRedo();
+}
     static class EnvironmentBase extends DataEditorSupport.Env implements SaveCookie {
         private EnvironmentBase(DataObject obj) {
             super(obj);

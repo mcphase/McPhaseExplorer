@@ -68,13 +68,18 @@ public abstract class DataObjectBase extends MultiDataObject implements Lookup.P
         return support;
     }
 
-    @Override
+    /*@Override
     protected Node createNodeDelegate() {
         //Create a standard DataNode to represent the DataObject
         return new DataNode(this, Children.LEAF); //replaced MR by following line 23.1.22
       // return new DataNode(this, Children.LEAF,getLookup());
-    }
+    }*/
 
+    @Override
+protected Node createNodeDelegate() {
+    return new DataNode(this, Children.LEAF, getLookup());
+}
+    
     @Override
     public Lookup getLookup() {
         //Return the modifiable lookup

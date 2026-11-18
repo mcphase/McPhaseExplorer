@@ -32,6 +32,7 @@ import org.openide.util.NotImplementedException;
 import org.openide.windows.IOProvider;
 import org.openide.windows.InputOutput;
 
+
 /**
  * This class implements a basic visual editor, which can be embedded in a
  * multiple-editor environment.
@@ -157,11 +158,15 @@ public class VisualEditorBase extends JPanel implements MultiViewElement, Serial
      *
      * @return
      */
-    @Override
+    /*@Override
     public UndoRedo getUndoRedo() {
-        return UndoRedo.NONE;
-    }
+        return support.NONE;
+    }*/
 
+    @Override
+public UndoRedo getUndoRedo() {
+    return ((EditorSupportBase) support).getEditorUndoRedo();
+}
     /**
      *
      * 

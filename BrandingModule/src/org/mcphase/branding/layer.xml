@@ -9,7 +9,7 @@
         </folder>
     </folder>
     <folder name="Shortcuts">
-    <file name="D-s.shadow">
+    <file name="D-S.shadow">
         <attr name="originalFile"
               stringvalue="Actions/System/org-openide-actions-SaveAction.instance"/>
     </file>

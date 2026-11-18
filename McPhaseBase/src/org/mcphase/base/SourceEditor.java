@@ -46,6 +46,11 @@ public class SourceEditor extends CloneableEditor implements MultiViewElement, R
     private transient JComponent toolbar;
     private final String name;
     
+public SourceEditor(EditorSupportBase editorSupport) {
+    super(editorSupport);
+    this.editorSupport = editorSupport;
+    this.name = "SourceEditor";
+}
     /**
      * Creates a new instance of SourceEditor.
      * @param editorSupport the editor support associated with the editor
@@ -242,11 +247,15 @@ if(!editorSupport.isModified())
         }
         
     }
-    @Override
+/*    @Override
     public UndoRedo getUndoRedo() {
         //return super.getUndoRedo();
         return UndoRedo.NONE;
-    }
+    }*/
+    @Override
+public UndoRedo getUndoRedo() {
+    return ((EditorSupportBase) editorSupport).getEditorUndoRedo();
+}
     
     protected CloneableEditor createCloneableEditor () {
         return new SourceEditor(editorSupport);
