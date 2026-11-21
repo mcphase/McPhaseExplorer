@@ -179,6 +179,7 @@ public class iniEditor extends VisualEditorBase {
 
         registerComponent("exit", jCheckBoxexit);
         registerComponent("pause", jCheckBoxpause);
+        registerComponent("save_sps_file", jCheckBoxSaveSpsFile);
         registerComponent("displayall", jCheckBoxdisplayall);
         registerComponent("logfevsQ", jCheckBoxlogfevsQ);
         registerComponent("demag", jCheckBoxdemag);
@@ -358,6 +359,7 @@ public class iniEditor extends VisualEditorBase {
         jTextFieldnofspincorrs = new javax.swing.JTextField();
         jLabel47 = new javax.swing.JLabel();
         jLabel51 = new javax.swing.JLabel();
+        jCheckBoxSaveSpsFile = new javax.swing.JCheckBox();
         jPanelXYPhasediagram = new javax.swing.JPanel();
         jLabel10 = new javax.swing.JLabel();
         jLabel37 = new javax.swing.JLabel();
@@ -909,6 +911,14 @@ public class iniEditor extends VisualEditorBase {
 
         jLabel51.setText(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jLabel51.text")); // NOI18N
 
+        jCheckBoxSaveSpsFile.setText(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveSpsFile.text")); // NOI18N
+        jCheckBoxSaveSpsFile.setToolTipText(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveSpsFile.toolTipText")); // NOI18N
+        jCheckBoxSaveSpsFile.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jCheckBoxSaveSpsFileActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout jPanelMagneticScatteringLayout = new javax.swing.GroupLayout(jPanelMagneticScattering);
         jPanelMagneticScattering.setLayout(jPanelMagneticScatteringLayout);
         jPanelMagneticScatteringLayout.setHorizontalGroup(
@@ -930,7 +940,10 @@ public class iniEditor extends VisualEditorBase {
                         .addGap(103, 103, 103)
                         .addComponent(jLabel49, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jTextFieldmaxQ, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addComponent(jTextFieldmaxQ, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(jPanelMagneticScatteringLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(jCheckBoxSaveSpsFile, javax.swing.GroupLayout.PREFERRED_SIZE, 165, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addContainerGap(377, Short.MAX_VALUE))
         );
         jPanelMagneticScatteringLayout.setVerticalGroup(
@@ -948,8 +961,12 @@ public class iniEditor extends VisualEditorBase {
                 .addGroup(jPanelMagneticScatteringLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                     .addComponent(jLabel47)
                     .addComponent(jTextFieldnofspincorrs, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
-                .addGap(129, 129, 129))
+                .addGap(42, 42, 42)
+                .addComponent(jCheckBoxSaveSpsFile)
+                .addGap(234, 234, 234))
         );
+
+        jCheckBoxSaveSpsFile.getAccessibleContext().setAccessibleDescription(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveSpsFile.AccessibleContext.accessibleDescription")); // NOI18N
 
         jTabbedPane1.addTab(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jPanelMagneticScattering.TabConstraints.tabTitle"), jPanelMagneticScattering); // NOI18N
         jPanelMagneticScattering.getAccessibleContext().setAccessibleDescription(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jPanelMagneticScattering.AccessibleContext.accessibleDescription")); // NOI18N
@@ -1762,7 +1779,12 @@ public class iniEditor extends VisualEditorBase {
         // TODO add your handling code here:
     }//GEN-LAST:event_jCheckBoxdemagActionPerformed
 
+    private void jCheckBoxSaveSpsFileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCheckBoxSaveSpsFileActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jCheckBoxSaveSpsFileActionPerformed
+
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JCheckBox jCheckBoxSaveSpsFile;
     private javax.swing.JCheckBox jCheckBoxdemag;
     private javax.swing.JCheckBox jCheckBoxdisplayall;
     private javax.swing.JCheckBox jCheckBoxexit;
