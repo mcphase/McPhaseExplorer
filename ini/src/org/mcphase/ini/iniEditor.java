@@ -180,6 +180,7 @@ public class iniEditor extends VisualEditorBase {
         registerComponent("exit", jCheckBoxexit);
         registerComponent("pause", jCheckBoxpause);
         registerComponent("save_sps_file", jCheckBoxSaveSpsFile);
+        registerComponent("save_cvg_file", jCheckBoxSaveCvgFile);
         registerComponent("displayall", jCheckBoxdisplayall);
         registerComponent("logfevsQ", jCheckBoxlogfevsQ);
         registerComponent("demag", jCheckBoxdemag);
@@ -360,6 +361,7 @@ public class iniEditor extends VisualEditorBase {
         jLabel47 = new javax.swing.JLabel();
         jLabel51 = new javax.swing.JLabel();
         jCheckBoxSaveSpsFile = new javax.swing.JCheckBox();
+        jCheckBoxSaveCvgFile = new javax.swing.JCheckBox();
         jPanelXYPhasediagram = new javax.swing.JPanel();
         jLabel10 = new javax.swing.JLabel();
         jLabel37 = new javax.swing.JLabel();
@@ -456,13 +458,13 @@ public class iniEditor extends VisualEditorBase {
         jTextFields50 = new javax.swing.JTextField();
         jTextFields60 = new javax.swing.JTextField();
         jLabel27 = new javax.swing.JLabel();
-        jComboBoxout1 = new javax.swing.JComboBox<>();
-        jComboBoxout2 = new javax.swing.JComboBox<>();
-        jComboBoxout3 = new javax.swing.JComboBox<>();
-        jComboBoxout4 = new javax.swing.JComboBox<>();
-        jComboBoxout5 = new javax.swing.JComboBox<>();
-        jComboBoxout6 = new javax.swing.JComboBox<>();
-        jComboBoxout7 = new javax.swing.JComboBox<>();
+        jComboBoxout1 = new javax.swing.JComboBox<String>();
+        jComboBoxout2 = new javax.swing.JComboBox<String>();
+        jComboBoxout3 = new javax.swing.JComboBox<String>();
+        jComboBoxout4 = new javax.swing.JComboBox<String>();
+        jComboBoxout5 = new javax.swing.JComboBox<String>();
+        jComboBoxout6 = new javax.swing.JComboBox<String>();
+        jComboBoxout7 = new javax.swing.JComboBox<String>();
         jLabel63 = new javax.swing.JLabel();
         jTextFieldNii = new javax.swing.JTextField();
         jTextFieldsNij = new javax.swing.JTextField();
@@ -919,6 +921,14 @@ public class iniEditor extends VisualEditorBase {
             }
         });
 
+        jCheckBoxSaveCvgFile.setText(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveCvgFile.text")); // NOI18N
+        jCheckBoxSaveCvgFile.setToolTipText(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveCvgFile.toolTipText")); // NOI18N
+        jCheckBoxSaveCvgFile.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jCheckBoxSaveCvgFileActionPerformed(evt);
+            }
+        });
+
         javax.swing.GroupLayout jPanelMagneticScatteringLayout = new javax.swing.GroupLayout(jPanelMagneticScattering);
         jPanelMagneticScattering.setLayout(jPanelMagneticScatteringLayout);
         jPanelMagneticScatteringLayout.setHorizontalGroup(
@@ -943,7 +953,10 @@ public class iniEditor extends VisualEditorBase {
                         .addComponent(jTextFieldmaxQ, javax.swing.GroupLayout.PREFERRED_SIZE, 61, javax.swing.GroupLayout.PREFERRED_SIZE))
                     .addGroup(jPanelMagneticScatteringLayout.createSequentialGroup()
                         .addContainerGap()
-                        .addComponent(jCheckBoxSaveSpsFile, javax.swing.GroupLayout.PREFERRED_SIZE, 165, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addComponent(jCheckBoxSaveSpsFile, javax.swing.GroupLayout.PREFERRED_SIZE, 165, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(jPanelMagneticScatteringLayout.createSequentialGroup()
+                        .addContainerGap()
+                        .addComponent(jCheckBoxSaveCvgFile, javax.swing.GroupLayout.PREFERRED_SIZE, 165, javax.swing.GroupLayout.PREFERRED_SIZE)))
                 .addContainerGap(377, Short.MAX_VALUE))
         );
         jPanelMagneticScatteringLayout.setVerticalGroup(
@@ -963,7 +976,9 @@ public class iniEditor extends VisualEditorBase {
                     .addComponent(jTextFieldnofspincorrs, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(42, 42, 42)
                 .addComponent(jCheckBoxSaveSpsFile)
-                .addGap(234, 234, 234))
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(jCheckBoxSaveCvgFile)
+                .addGap(207, 207, 207))
         );
 
         jCheckBoxSaveSpsFile.getAccessibleContext().setAccessibleDescription(org.openide.util.NbBundle.getMessage(iniEditor.class, "iniEditor.jCheckBoxSaveSpsFile.AccessibleContext.accessibleDescription")); // NOI18N
@@ -1783,7 +1798,12 @@ public class iniEditor extends VisualEditorBase {
         // TODO add your handling code here:
     }//GEN-LAST:event_jCheckBoxSaveSpsFileActionPerformed
 
+    private void jCheckBoxSaveCvgFileActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jCheckBoxSaveCvgFileActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_jCheckBoxSaveCvgFileActionPerformed
+
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JCheckBox jCheckBoxSaveCvgFile;
     private javax.swing.JCheckBox jCheckBoxSaveSpsFile;
     private javax.swing.JCheckBox jCheckBoxdemag;
     private javax.swing.JCheckBox jCheckBoxdisplayall;
